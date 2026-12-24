@@ -1,19 +1,31 @@
-<a href="https://github.com/leandrosab?tab=repositories"><picture><source media="(max-width: 600px)" srcset="assets/head-narrow.svg"><img src="assets/head.svg" alt="leandrosab" width="100%" align="top"></picture></a><a href="https://github.com/leandrosab/FLY-Track"><picture><source media="(max-width: 600px)" srcset="assets/fly-track-narrow.svg"><img src="assets/fly-track.svg" alt="FLY-Track, built with Three.Js, boarding" width="100%" align="top"></picture></a><a href="https://github.com/leandrosab/BlackJack_Web"><picture><source media="(max-width: 600px)" srcset="assets/blackjack-narrow.svg"><img src="assets/blackjack.svg" alt="Blackjack, built with Socket.Io, boarding" width="100%" align="top"></picture></a><a href="https://github.com/leandrosab/m346"><picture><source media="(max-width: 600px)" srcset="assets/m346-narrow.svg"><img src="assets/m346.svg" alt="Go drills, built with Go, taxiing" width="100%" align="top"></picture></a><a href="https://github.com/leandrosab/spotify-dup"><picture><source media="(max-width: 600px)" srcset="assets/song-duplicates-narrow.svg"><img src="assets/song-duplicates.svg" alt="Song dupes, built with Powershell, landed" width="100%" align="top"></picture></a><a href="https://github.com/leandrosab/sbb-anzeige"><picture><source media="(max-width: 600px)" srcset="assets/sbb-board-narrow.svg"><img src="assets/sbb-board.svg" alt="SBB board, built with Javascript, landed" width="100%" align="top"></picture></a>
+<picture><source media="(max-width: 600px)" srcset="assets/board-narrow.svg"><img src="assets/board.svg" alt="Leandro Šabotić. Apprentice developer at Boss Info in Sursee, Luzern, since August 2025. After hours: flight sim, music, gaming." width="100%"></picture>
 
-<br>
+Hi, I'm Leandro. I'm training as an application developer (Informatiker EFZ) at Boss Info in Sursee, Switzerland.
 
-I build web apps, mostly about flights, trains and cards. Click a row to open the project. **Boarding** means it's online and you can try it now.
+### Experience
 
-### FLY-Track
+**Apprentice in Computer Science, Application Development**<br>
+Boss Info, Sursee, Switzerland<br>
+August 2025 to today
 
-<a href="https://fly-track.vercel.app"><img src="assets/fly-track-app.jpg" alt="FLY-Track showing a 3D globe with a flight from Zurich to New York" width="100%"></a>
+**From my school modules**
+- Building backends with Laravel
+- Object-oriented programming in C#
+- Writing small web APIs in Go
+- Automating tasks with PowerShell
 
-Pick a real airline flight, fly it in your simulator, and follow it on a 3D globe. Finished flights go into a logbook, with the aircraft the airline used next to the one you flew. No account needed to try it.
+**In my own time**
+- Building full web apps and putting them online, from the database to the interface
+- Working with user accounts, live multiplayer and 3D graphics in the browser
 
-**[Open FLY-Track](https://fly-track.vercel.app)** or [read the code](https://github.com/leandrosab/FLY-Track). Next.js, TypeScript, Three.js, Supabase.
+### What I work with
 
-### Blackjack Royale
+TypeScript, JavaScript, React, Next.js, Node.js, Supabase, Firebase, Laravel, C#, Go, PowerShell
 
-Multiplayer blackjack for up to five players a table, with live chat, a leaderboard and play money only.
+### After hours
 
-**[Take a seat](https://blackjack-web-h5aj.onrender.com)** or [read the code](https://github.com/leandrosab/BlackJack_Web). Node.js, Express, Socket.IO.
+Flight simulation, music and gaming. The flying got a bit out of hand, so I built [my own flight tracker](https://fly-track.vercel.app) for it.
+
+### Say hi
+
+[Find me on LinkedIn](https://www.linkedin.com/in/leandro-%C5%A1aboti%C4%87-9a0a51324/)
