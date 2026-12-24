@@ -1,35 +1,12 @@
 <picture><source media="(max-width: 600px)" srcset="assets/board-narrow.svg"><img src="assets/board.svg" alt="Leandro Šabotić. Apprentice developer at Boss Info in Sursee, Luzern, since August 2025. After hours: flight sim, music, gaming." width="100%"></picture>
 
-Hi, I'm Leandro. I'm training as an application developer (Informatiker EFZ) at Boss Info in Sursee, Switzerland.
+<picture><source media="(max-width: 600px)" srcset="assets/experience-narrow.svg"><img src="assets/experience.svg" alt="Apprentice application developer at Boss Info, Sursee, August 2025 to today. School modules: Laravel backends, C# object-oriented, Go small web APIs, PowerShell automation. In my own time: Full web apps from database to screen, Live multiplayer with user accounts, 3D graphics in the browser." width="100%"></picture>
 
-### Experience
+<picture><source media="(max-width: 600px)" srcset="assets/skills-narrow.svg"><img src="assets/skills.svg" alt="What I work with: TypeScript, JavaScript, React, Next.js, Node.js, Supabase, Firebase, Laravel, C#, Go, PowerShell." width="100%"></picture>
 
-**Apprentice in Computer Science, Application Development**<br>
-Boss Info, Sursee, Switzerland<br>
-August 2025 to today
+<picture><source media="(max-width: 600px)" srcset="assets/stats-narrow.svg"><img src="assets/stats.svg" alt="51 contributions in the last year, 21 active days. Most used language: TypeScript." width="100%"></picture>
 
-**From my school modules**
-- Building backends with Laravel
-- Object-oriented programming in C#
-- Writing small web APIs in Go
-- Automating tasks with PowerShell
+<picture><source media="(max-width: 600px)" srcset="assets/hobbies-narrow.svg"><img src="assets/hobbies.svg" alt="After hours: Flight sim, Music, Gaming." width="100%"></picture>
 
-**In my own time**
-- Building full web apps and putting them online, from the database to the interface
-- Working with user accounts, live multiplayer and 3D graphics in the browser
-
-### My GitHub year
-
-<picture><source media="(max-width: 600px)" srcset="assets/stats-narrow.svg"><img src="assets/stats.svg" alt="My contributions over the last year, when I commit, and the languages I use" width="100%"></picture>
-
-### What I work with
-
-TypeScript, JavaScript, React, Next.js, Node.js, Supabase, Firebase, Laravel, C#, Go, PowerShell
-
-### After hours
-
-Flight simulation, music and gaming. The flying got a bit out of hand, so I built [my own flight tracker](https://fly-track.vercel.app) for it.
-
-### Say hi
-
-[Find me on LinkedIn](https://www.linkedin.com/in/leandro-%C5%A1aboti%C4%87-9a0a51324/)
+<a href="https://fly-track.vercel.app"><img src="assets/button-flights.svg" alt="Try my flight tracker" width="49%"></a>
+<a href="https://www.linkedin.com/in/leandro-%C5%A1aboti%C4%87-9a0a51324/"><img src="assets/button-linkedin.svg" alt="Find me on LinkedIn" width="49%"></a>
