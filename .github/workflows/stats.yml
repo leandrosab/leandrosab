@@ -21,7 +21,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Save the new images if anything changed
         run: |
-          git add assets/stats.svg assets/stats-narrow.svg
+          git add assets/card.svg assets/card-narrow.svg assets/activity.svg assets/activity-narrow.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
