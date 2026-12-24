@@ -18,6 +18,10 @@ August 2025 to today
 - Building full web apps and putting them online, from the database to the interface
 - Working with user accounts, live multiplayer and 3D graphics in the browser
 
+### My GitHub year
+
+<picture><source media="(max-width: 600px)" srcset="assets/stats-narrow.svg"><img src="assets/stats.svg" alt="My contributions over the last year, when I commit, and the languages I use" width="100%"></picture>
+
 ### What I work with
 
 TypeScript, JavaScript, React, Next.js, Node.js, Supabase, Firebase, Laravel, C#, Go, PowerShell
