@@ -14,17 +14,20 @@ from zoneinfo import ZoneInfo
 USER = 'leandrosab'
 JOB_START = date(2025, 8, 1)
 ABOUT = [
-    ('Role', 'Apprentice app developer'),
+    ('Role', 'Apprentice ERP developer'),
     ('Host', 'Boss Info, Sursee'),
     ('Location', 'Luzern, Switzerland'),
     ('Uptime.Job', None),                      # filled in every day
+    None,
+    ('Work.ERP', 'Dynamics 365 Business Central'),
+    ('Work.Languages', 'AL, C/AL'),
     None,
     ('Languages.Code', 'TypeScript, C#, Go, PowerShell'),
     ('Languages.Web', 'JavaScript, HTML, CSS'),
     ('Frameworks', 'React, Next.js, Laravel, Node.js'),
     ('Databases', 'Supabase, Firebase'),
     None,
-    ('Hobbies', 'Flight sim, Music, Gaming'),
+    ('Hobbies', 'Cars, Music, Gaming, Flight sim'),
 ]
 CONTACT = [('LinkedIn', 'Leandro Šabotić'), ('Instagram', 'leandrosab_'), ('TikTok', '@leandro_sab'),
            ('Spotify', 'leandro.sab'), ('Discord', 'leandro.sab')]
