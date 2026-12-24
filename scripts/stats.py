@@ -26,7 +26,8 @@ ABOUT = [
     None,
     ('Hobbies', 'Flight sim, Music, Gaming'),
 ]
-CONTACT = [('LinkedIn', 'Leandro Šabotić'), ('GitHub', USER)]
+CONTACT = [('LinkedIn', 'Leandro Šabotić'), ('Instagram', 'leandrosab_'), ('TikTok', '@leandro_sab'),
+           ('Spotify', 'leandro.sab'), ('Discord', 'leandro.sab')]
 
 TZ = ZoneInfo('Europe/Zurich')
 # HTML and CSS are left out because exported study notes would drown out the real code.
@@ -145,8 +146,8 @@ def card(d):
         f'<text x="{x}" y="{y + i * step}">{t}</text>' for i, t in enumerate(lines(n)) if t) + '</g>'
     count = len(list(lines(60)))
     h = 30 + count * 21 + 18
-    _, ph = portrait(0, 0, 10.6, 12.7)
-    save('card.svg', 1080, h, label, portrait(12, (h - ph) / 2 + 10, 10.6, 12.7)[0] + info(482, 42, 16, 21, 59))
+    _, ph = portrait(0, 0, 10, 12)
+    save('card.svg', 1080, h, label, portrait(16, (h - ph) / 2 + 10, 10, 12)[0] + info(482, 42, 16, 21, 59))
     p, ph = portrait(16, 30, 9.9, 11.9)
     save('card-narrow.svg', 460, round(ph + 62 + count * 20), label, p + info(16, round(ph + 62), 14, 20, 51))
 
